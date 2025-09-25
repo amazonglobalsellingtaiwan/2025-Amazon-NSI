@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 亞馬遜新賣家大禮包 - 重磅升級</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', 'Microsoft JhengHei', sans-serif;
+            line-height: 1.6;
+            color: #161D26;
+            background-color: #FFFFFF;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Amazon Brand Colors */
+        .bg-smile-orange { background-color: #FF6200; }
+        .bg-squid-ink { background-color: #161D26; }
+        .bg-white { background-color: #FFFFFF; }
+        .bg-off-white { background-color: #F5F3EF; }
+        
+        .text-smile-orange { color: #FF6200; }
+        .text-squid-ink { color: #161D26; }
+        .text-white { color: #FFFFFF; }
+        .text-off-white-special { color: #F55600; }
+        
+        /* Header */
+        .header {
+            background-color: #161D26;
+            padding: 20px 0;
+            text-align: center;
+        }
+        
+        .amazon-logo {
+            height: 40px;
+            width: auto;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #F5F3EF 0%, #FFFFFF 100%);
+            padding: 60px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            font-weight: bold;
+            color: #161D26;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero .highlight {
+            color: #FF6200;
+            font-size: 52px;
+        }
+        
+        .hero-subtitle {
+            font-size: 24px;
+            color: #161D26;
+            margin-bottom: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero-image {
+            max-width: 100%;
+            height: auto;
+            margin: 40px 0;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(22, 29, 38, 0.1);
+        }
+        
+        /* Upgrade Highlights */
+        .upgrades {
+            background-color: #FFFFFF;
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 42px;
+            font-weight: bold;
+            color: #161D26;
+            margin-bottom: 60px;
+        }
+        
+        .upgrade-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .upgrade-card {
+            background-color: #F5F3EF;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .upgrade-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(22, 29, 38, 0.1);
+        }
+        
+        .upgrade-number {
+            background-color: #FF6200;
+            color: #FFFFFF;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+        
+        .upgrade-title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #161D26;
+            margin-bottom: 15px;
+        }
+        
+        .upgrade-description {
+            font-size: 18px;
+            color: #161D26;
+            line-height: 1.6;
+        }
+        
+        .highlight-stats {
+            background-color: #FF6200;
+            color: #FFFFFF;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        
+        /* Country Selection */
+        .country-selection {
+            background-color: #F5F3EF;
+            padding: 80px 0;
+        }
+        
+        .country-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .country-card {
+            background-color: #FFFFFF;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 3px solid transparent;
+        }
+        
+        .country-card:hover {
+            border-color: #FF6200;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 98, 0, 0.2);
+        }
+        
+        .country-flag {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        
+        .country-name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #161D26;
+            margin-bottom: 10px;
+        }
+        
+        .country-benefit {
+            font-size: 16px;
+            color: #FF6200;
+            font-weight: bold;
+        }
+        
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(22, 29, 38, 0.8);
+        }
+        
+        .modal-content {
+            background-color: #FFFFFF;
+            margin: 5% auto;
+            padding: 40px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 800px;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+        }
+        
+        .close {
+            color: #161D26;
+            float: right;
+            font-size: 32px;
+            font-weight: bold;
+            cursor: pointer;
+            position: absolute;
+            right: 20px;
+            top: 15px;
+        }
+        
+        .close:hover {
+            color: #FF6200;
+        }
+        
+        .modal-title {
+            font-size: 32px;
+            font-weight: bold;
+            color: #161D26;
+            margin-bottom: 30px;
+            padding-right: 50px;
+        }
+        
+        .benefit-item {
+            background-color: #F5F3EF;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 5px solid #FF6200;
+        }
+        
+        .benefit-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #161D26;
+            margin-bottom: 10px;
+        }
+        
+        .benefit-description {
+            font-size: 16px;
+            color: #161D26;
+            line-height: 1.5;
+        }
+        
+        .currency-note {
+            color: #FF6200;
+            font-weight: bold;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background-color: #161D26;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .cta-title {
+            font-size: 36px;
+            font-weight: bold;
+            color: #FFFFFF;
+            margin-bottom: 20px;
+        }
+        
+        .cta-description {
+            font-size: 20px;
+            color: #FFFFFF;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-button {
+            background-color: #FF6200;
+            color: #FFFFFF;
+            padding: 20px 40px;
+            font-size: 20px;
+            font-weight: bold;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background-color: #e55500;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255, 98, 0, 0.3);
+        }
+        
+        /* Footer */
+        .footer {
+            background-color: #F5F3EF;
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        .footer-text {
+            color: #161D26;
+            font-size: 14px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero .highlight {
+                font-size: 40px;
+            }
+            
+            .hero-subtitle {
+                font-size: 20px;
+            }
+            
+            .section-title {
+                font-size: 32px;
+            }
+            
+            .upgrade-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .country-grid {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            }
+            
+            .modal-content {
+                margin: 10% auto;
+                padding: 20px;
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <img src="Amazon_Logo_White.png" alt="Amazon" class="amazon-logo">
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>
+                    <span class="highlight">2025 新賣家大禮包</span><br>
+                    重磅優惠升級
+                </h1>
+                <p class="hero-subtitle">
+                    外銷拓點，還在拖著一卡皮箱出國參展？新世代跨境電商不用這麼累！<br>
+                    亞馬遜全球開店 = 你的百寶箱 🔸官方工具 🔸免費顧問 🔸多重福利<br>
+                    低門檻暢賣 18 國，邊賣邊領高額回饋！
+                </p>
+                <img src="hero-image.jpg" alt="2025新賣家大禮包" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Upgrade Highlights -->
+    <section class="upgrades">
+        <div class="container">
+            <h2 class="section-title">2025 新賣家入門大禮包，比往年更升級</h2>
+            
+            <div class="upgrade-grid">
+                <div class="upgrade-card">
+                    <div class="upgrade-number">1</div>
+                    <h3 class="upgrade-title">賣到哪裡，回饋就跟到哪裡！</h3>
+                    <p class="upgrade-description">
+                        從 5 區 9 國 ➜ 全面適用 10 區 18 國<br>
+                        各區獨立福利，累積最高 50 萬⁺ 美元回饋
+                    </p>
+                    <div class="highlight-stats">
+                        🌍 全面適用 10 區 18 國
+                    </div>
+                </div>
+                
+                <div class="upgrade-card">
+                    <div class="upgrade-number">2</div>
+                    <h3 class="upgrade-title">免等下月，首筆銷售即刻回饋！</h3>
+                    <p class="upgrade-description">
+                        加拿大站、沙烏地阿拉伯站、阿聯站、墨西哥站、新加坡站、歐洲新站點（荷蘭站、瑞典站、波蘭站、比利時站、愛爾蘭站），首筆銷售就能抵扣佣金，降低初期成本<br>
+                        各區加總最高可享 30 萬⁺美元抵用券
+                    </p>
+                    <div class="highlight-stats">
+                        💰 最高可享 30 萬⁺美元抵用券
+                    </div>
+                </div>
+                
+                <div class="upgrade-card">
+                    <div class="upgrade-number">3</div>
+                    <h3 class="upgrade-title">廣告折扣放大 20 倍！</h3>
+                    <p class="upgrade-description">
+                        單國折扣券 50 美元 ➜ 最高 1000 美元<br>
+                        英/法/德/義/西獨立領取福利，最多可拿 5 份，投越多、賺越大
+                    </p>
+                    <div class="highlight-stats">
+                        📈 最高 1000 美元廣告折扣券
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; background-color: #F5F3EF; padding: 30px; border-radius: 15px; margin-top: 40px;">
+                <h3 style="color: #FF6200; font-size: 24px; margin-bottom: 15px;">🔥 免登錄，輕鬆打包上車</h3>
+                <p style="font-size: 18px; color: #161D26;">
+                    不論你是「第一次跨境的跟團新手」，還是「準備拓點的自助玩家」，<br>
+                    只要符合資格，大禮包立即自動生效。今天，就是出發的絕佳時機！
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Country Selection -->
+    <section class="country-selection">
+        <div class="container">
+            <h2 class="section-title">選擇銷售站點，查看專屬優惠</h2>
+            <p style="text-align: center; font-size: 20px; color: #161D26; margin-bottom: 20px;">
+                點擊下方站點，了解各國專屬福利細節
+            </p>
+            
+            <div class="country-grid">
+                <div class="country-card" onclick="openModal('usa')">
+                    <div class="country-flag">🇺🇸</div>
+                    <div class="country-name">美國站</div>
+                    <div class="country-benefit">最高 $52,500 回饋</div>
+                </div>
+                
+                <div class="country-card" onclick="openModal('europe')">
+                    <div class="country-flag">🇪🇺</div>
+                    <div class="country-name">歐洲五國站</div>
+                    <div class="country-benefit">英/法/德/義/西 各站獨立福利</div>
+                </div>
+                
+                <div class="country-card" onclick="openModal('japan')">
+                    <div class="country-flag">🇯🇵</div>
+                    <div class="country-name">日本站</div>
+                    <div class="country-benefit">最高約 $52,500 美金回饋</div>
+                </div>
+                
+                <div class="country-card" onclick="openModal('australia')">
+                    <div class="country-flag">🇦🇺</div>
+                    <div class="country-name">澳洲站</div>
+                    <div class="country-benefit">最高 AU$75,000 回饋 (約$52,500)</div>
+                </div>
+                
+                <div class="country-card" onclick="openModal('canada')">
+                    <div class="country-flag">🇨🇦</div>
+                    <div class="country-name">加拿大站</div>
+                    <div class="country-benefit">CA$71,000 預付抵用券 (約$52,500)</div>
+                </div>
+                
+                <div class="country-card" onclick="openModal('mexico')">
+                    <div class="country-flag">🇲🇽</div>
+                    <div class="country-name">墨西哥站</div>
+                    <div class="country-benefit">約 5 萬美元預付折價券</div>
+                </div>
+                
+                <div class="country-card" onclick="openModal('saudi')">
+                    <div class="country-flag">🇸🇦</div>
+                    <div class="country-name">沙烏地阿拉伯站</div>
+                    <div class="country-benefit">約 5 萬美元預付折價券</div>
+                </div>
+                
+                <div class="country-card" onclick="openModal('uae')">
+                    <div class="country-flag">🇦🇪</div>
+                    <div class="country-name">阿拉伯聯合大公國站</div>
+                    <div class="country-benefit">約 5 萬美元預付折價券</div>
+                </div>
+                
+                <div class="country-card" onclick="openModal('singapore')">
+                    <div class="country-flag">🇸🇬</div>
+                    <div class="country-name">新加坡站</div>
+                    <div class="country-benefit">50,000 美元折價券</div>
+                </div>
+                
+                <div class="country-card" onclick="openModal('europe-new')">
+                    <div class="country-flag">🇪🇺</div>
+                    <div class="country-name">歐洲新站點</div>
+                    <div class="country-benefit">荷/瑞/波/比/愛 約$52,500 美金</div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; background-color: #FFFFFF; padding: 20px; border-radius: 10px; margin-top: 30px; border: 2px solid #FF6200;">
+                <p style="color: #FF6200; font-weight: bold; font-size: 16px;">
+                    ⚠️ 重要提醒：各站點折價券金額皆使用當地貨幣單位，美元金額僅供參考，實際金額以賣家平台資訊為準。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals for each country -->
+    <!-- USA Modal -->
+    <div id="usa-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('usa')">&times;</span>
+            <h2 class="modal-title">🇺🇸 美國站專屬福利</h2>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">💰 品牌銷售額回饋</div>
+                <div class="benefit-description">
+                    前 5 萬美元品牌銷售額回饋 10%，之後回饋 5%<br>
+                    最高品牌銷售額回饋 $52,500 美金
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📦 物流福利</div>
+                <div class="benefit-description">
+                    • $200 VINE 優惠券<br>
+                    • $200 配送費優惠<br>
+                    • $400 入庫配置服務費優惠<br>
+                    • 免倉儲利用率附加費<br>
+                    • 免低量庫存費<br>
+                    • AWD 倉儲費 9 折
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📈 廣告福利</div>
+                <div class="benefit-description">
+                    最高 $1,000 商品推廣廣告折扣券<br>
+                    階梯式獎勵：花費越多，回饋越高！
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">🎫 促銷福利</div>
+                <div class="benefit-description">
+                    $50 優惠券費用優惠
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📋 入場資格</div>
+                <div class="benefit-description">
+                    必須註冊為專業賣家 (Professional Sellers)<br>
+                    發布的第一個可供購買的 ASIN 時間：無要求
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID=ATVPDKIKX0DER&passthrough%2FsuperSource=OAR&ref=as_tw_ags_home_bb_cta_na&language=zh_tw&passthrough%2FinitialSessionID=356-4936548-1566419&passthrough%2F?ld=SOTWSOALEADFORMINDIVIDUALNULLMKT2025" target="_blank" class="cta-button">立即開店</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Europe Modal -->
+    <div id="europe-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('europe')">&times;</span>
+            <h2 class="modal-title">🇪🇺 歐洲五國站專屬福利</h2>
+            <p style="color: #FF6200; font-weight: bold; margin-bottom: 20px;">英國/法國/德國/義大利/西班牙 各站獨立福利</p>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">💰 品牌銷售額回饋</div>
+                <div class="benefit-description">
+                    前 5 萬美元品牌銷售額回饋 10%，之後回饋 5%<br>
+                    最高品牌銷售額回饋 $52,500 美金
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📦 物流福利</div>
+                <div class="benefit-description">
+                    • $200 VINE 優惠券<br>
+                    • $200 配送費優惠<br>
+                    • 免倉儲利用率附加費<br>
+                    • 免低量庫存費
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📈 廣告福利</div>
+                <div class="benefit-description">
+                    每個站點最高 $1,000 商品推廣廣告折扣券<br>
+                    <strong>最多可領 5 份抵用券！</strong>
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">🎫 促銷福利</div>
+                <div class="benefit-description">
+                    $50 美金優惠券費用優惠
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📋 入場資格</div>
+                <div class="benefit-description">
+                    必須註冊為專業賣家 (Professional Sellers)<br>
+                    發布的第一個可供購買的 ASIN 時間：無要求
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID=A1F83G8C2ARO7P&passthrough%2FsuperSource=OAR&ref=as_tw_ags_home_body_cta_na&language=zh_tw&passthrough%2FinitialSessionID=356-4936548-1566419&passthrough%2F?ld=SOTWSOALEADFORMINDIVIDUALNULLMKT2025" target="_blank" class="cta-button">立即開店</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Japan Modal -->
+    <div id="japan-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('japan')">&times;</span>
+            <h2 class="modal-title">🇯🇵 日本站專屬福利</h2>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">💰 品牌銷售額回饋</div>
+                <div class="benefit-description">
+                    前 5 萬美元品牌銷售額回饋 10%，之後回饋 5%<br>
+                    最高品牌銷售額回饋約 $52,500 美金
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📦 物流福利</div>
+                <div class="benefit-description">
+                    • $200 VINE 優惠券<br>
+                    • $200 配送費優惠<br>
+                    • 免倉儲利用率附加費<br>
+                    • 免低量庫存費
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📈 廣告福利</div>
+                <div class="benefit-description">
+                    最高約 $1,000 美金商品推廣廣告折扣券
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">🎫 促銷福利</div>
+                <div class="benefit-description">
+                    $50 優惠券費用優惠
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📋 入場資格</div>
+                <div class="benefit-description">
+                    必須註冊為專業賣家 (Professional Sellers)<br>
+                    發布的第一個可供購買的 ASIN 時間：無要求
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID=A1VC38T7YXB528&passthrough%2FsuperSource=OAR&ref=as_tw_ags_home_tb_cta_na&language=zh_tw&passthrough%2FinitialSessionID=356-4936548-1566419&passthrough%2F?ld=SOTWSOALEADFORMINDIVIDUALNULLMKT2025" target="_blank" class="cta-button">立即開店</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Australia Modal -->
+    <div id="australia-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('australia')">&times;</span>
+            <h2 class="modal-title">🇦🇺 澳洲站專屬福利</h2>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">💰 品牌銷售額回饋</div>
+                <div class="benefit-description">
+                    品牌商品成交金額 5% 回饋<br>
+                    最高第一年 AU$75,000
+                </div>
+                <div class="currency-note">約 $52,500 美元</div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📦 物流福利</div>
+                <div class="benefit-description">
+                    最高 AU$300 入庫或配送費優惠
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📈 廣告福利</div>
+                <div class="benefit-description">
+                    最高 AU$1,500 商品推廣廣告折扣券
+                </div>
+                <div class="currency-note">約 $1,000 美元</div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📋 入場資格</div>
+                <div class="benefit-description">
+                    必須註冊為專業賣家 (Professional Sellers)<br>
+                    發布的第一個可供購買的 ASIN 時間：2024 年 1 月 1 日或以後
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID= A39IBJ37TRP1C6&passthrough%2FsuperSource=OAR&ref=as_tw_ags_news_body_cta_na&language=zh_tw&passthrough%2FinitialSessionID=356-4936548-1566419&passthrough%2F?ld=SOTWSOALEADFORMINDIVIDUALNULLMKT2025" target="_blank" class="cta-button">立即開店</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Canada Modal -->
+    <div id="canada-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('canada')">&times;</span>
+            <h2 class="modal-title">🇨🇦 加拿大站專屬福利</h2>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">💰 預付抵用券</div>
+                <div class="benefit-description">
+                    CA$71,000 預付抵用券，抵扣銷售佣金<br>
+                    第一個 5 萬美元品牌銷售額，每筆訂單可按銷售額 10% 的等額折價券抵扣佣金<br>
+                    5 萬美元之後的品牌銷售額，每筆可按銷售額的 5% 抵扣佣金，直到 52,500 美元折價券全部使用完畢
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📦 物流福利</div>
+                <div class="benefit-description">
+                    • 免低量庫存費<br>
+                    • 免倉儲利用率附加費<br>
+                    • 可加入「<a href="https://gs.amazon.com.tw/fba/sandbox" target="_blank" style="color: #FF6200; text-decoration: underline;">新品入倉優惠計劃</a>」
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📈 廣告福利</div>
+                <div class="benefit-description">
+                    最高 CA$1,250 商品推廣廣告折扣券
+                </div>
+                <div class="currency-note">約 $1,000 美元</div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📋 入場資格</div>
+                <div class="benefit-description">
+                    必須註冊為專業賣家 (Professional Sellers)<br>
+                    發布的第一個可供購買的 ASIN 時間：2025 年 1 月 1 日或以後
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID=ATVPDKIKX0DER&passthrough%2FsuperSource=OAR&ref=as_tw_ags_home_bb_cta_na&language=zh_tw&passthrough%2FinitialSessionID=356-4936548-1566419&passthrough%2F?ld=SOTWSOALEADFORMINDIVIDUALNULLMKT2025" target="_blank" class="cta-button">立即開店</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mexico Modal -->
+    <div id="mexico-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('mexico')">&times;</span>
+            <h2 class="modal-title">🇲🇽 墨西哥站專屬福利</h2>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">💰 預付抵用券</div>
+                <div class="benefit-description">
+                    每筆可按銷售額的 5% 抵扣佣金，直到約 5 萬美元的預付折價券全部使用完畢
+                </div>
+                <div class="benefit-description" style="color: #FF6200; font-weight: bold; margin-top: 10px;">
+                    條件：品牌所有者 6 個月內完成品牌註冊
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📈 廣告福利</div>
+                <div class="benefit-description">
+                    最高 $20,000 比索商品推廣廣告折扣券
+                </div>
+                <div class="currency-note">約 $1,000 美元</div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📋 入場資格</div>
+                <div class="benefit-description">
+                    必須註冊為專業賣家 (Professional Sellers)<br>
+                    發布的第一個可供購買的 ASIN 時間：2025 年 8 月 6 日或以後
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID=ATVPDKIKX0DER&passthrough%2FsuperSource=OAR&ref=as_tw_ags_home_bb_cta_na&language=zh_tw&passthrough%2FinitialSessionID=356-4936548-1566419&passthrough%2F?ld=SOTWSOALEADFORMINDIVIDUALNULLMKT2025" target="_blank" class="cta-button">立即開店</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Saudi Modal -->
+    <div id="saudi-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('saudi')">&times;</span>
+            <h2 class="modal-title">🇸🇦 沙烏地阿拉伯站專屬福利</h2>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">💰 預付抵用券</div>
+                <div class="benefit-description">
+                    每筆可按銷售額的 5% 抵扣佣金，直到約 5 萬美元的預付折價券全部使用完畢
+                </div>
+                <div class="benefit-description" style="color: #FF6200; font-weight: bold; margin-top: 10px;">
+                    條件：品牌所有者 6 個月內完成品牌註冊
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📈 廣告福利</div>
+                <div class="benefit-description">
+                    最高 $1,000 美元商品推廣廣告折扣券
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📋 入場資格</div>
+                <div class="benefit-description">
+                    必須註冊為專業賣家 (Professional Sellers)<br>
+                    發布的第一個可供購買的 ASIN 時間：2025 年 7 月 22 日或以後
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://line.me/ti/g2/2IJe6EZK3dfW5dZ-y3GzKUmBJyFouvBG1vNhng" target="_blank" class="cta-button">加入中東站新賣家討論群</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- UAE Modal -->
+    <div id="uae-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('uae')">&times;</span>
+            <h2 class="modal-title">🇦🇪 阿拉伯聯合大公國站專屬福利</h2>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">💰 預付抵用券</div>
+                <div class="benefit-description">
+                    每筆可按銷售額的 5% 抵扣佣金，直到約 5 萬美元的預付折價券全部使用完畢
+                </div>
+                <div class="benefit-description" style="color: #FF6200; font-weight: bold; margin-top: 10px;">
+                    條件：品牌所有者 6 個月內完成品牌註冊
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📈 廣告福利</div>
+                <div class="benefit-description">
+                    最高 $1,000 美元商品推廣廣告折扣券
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📋 入場資格</div>
+                <div class="benefit-description">
+                    必須註冊為專業賣家 (Professional Sellers)<br>
+                    發布的第一個可供購買的 ASIN 時間：2025 年 7 月 22 日或以後
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://line.me/ti/g2/2IJe6EZK3dfW5dZ-y3GzKUmBJyFouvBG1vNhng" target="_blank" class="cta-button">加入中東站新賣家討論群</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Singapore Modal -->
+    <div id="singapore-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('singapore')">&times;</span>
+            <h2 class="modal-title">🇸🇬 新加坡站專屬福利</h2>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">💰 預付抵用券</div>
+                <div class="benefit-description">
+                    每筆可按銷售額的 5% 抵扣佣金，直到約 5 萬美元的預付折價券全部使用完畢
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📈 廣告福利</div>
+                <div class="benefit-description">
+                    最高 $1,000 美元商品推廣廣告折扣券
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📋 入場資格</div>
+                <div class="benefit-description">
+                    必須註冊為專業賣家 (Professional Sellers)<br>
+                    發布的第一個可供購買的 ASIN 時間：2025 年 8 月 28 日或以後
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID=%20A19VAU5U5O7RUS&passthrough%2FsuperSource=OAR&ref=as_tw_ags_resources_bb_cta_eu&language=zh_tw&passthrough%2FinitialSessionID=356-4936548-1566419&passthrough%2F?ld=SOTWSOALEADFORMINDIVIDUALNULLMKT2025" target="_blank" class="cta-button">立即開店</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Europe New Modal -->
+    <div id="europe-new-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('europe-new')">&times;</span>
+            <h2 class="modal-title">🇪🇺 歐洲新站點專屬福利</h2>
+            <p style="color: #FF6200; font-weight: bold; margin-bottom: 20px;">荷蘭/瑞典/波蘭/比利時/愛爾蘭</p>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">💰 預付抵用券</div>
+                <div class="benefit-description">
+                    共約 52,500 美元預付折價券<br>
+                    第一個 5 萬美元品牌銷售額，每筆訂單可按銷售額 10% 的等額折價券抵扣佣金<br>
+                    5 萬美元之後的品牌銷售額，每筆可按銷售額的 5% 抵扣佣金，直到 52,500 美元折價券全部使用完畢
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📈 廣告福利</div>
+                <div class="benefit-description">
+                    廣告福利即將上線，請關注後續公告
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-title">📋 入場資格</div>
+                <div class="benefit-description">
+                    必須註冊為專業賣家 (Professional Sellers)<br>
+                    發布的第一個可供購買的 ASIN 時間：2025 年 9 月 10 日或以後
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID=A1F83G8C2ARO7P&passthrough%2FsuperSource=OAR&ref=as_tw_ags_home_body_cta_na&language=zh_tw&passthrough%2FinitialSessionID=356-4936548-1566419&passthrough%2F?ld=SOTWSOALEADFORMINDIVIDUALNULLMKT2025" target="_blank" class="cta-button">立即開店</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">立即開始您的亞馬遜全球開店之旅</h2>
+            <p class="cta-description">
+                符合資格的新賣家將自動享受大禮包福利，無需額外申請<br>
+                現在就是開始跨境電商的最佳時機！
+            </p>
+            <a href="https://gs.amazon.com.tw/sell?ld=SOTWSOAFBNSINULLMKTLandingPage250925" target="_blank" class="cta-button">
+                立即註冊 →
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                Copyright © 2025 Amazon. All Rights Reserved. | 版權所有 © 2025 亞馬遜。保留所有權利。<br>
+                * 升級2：抵用券適用6區 ①加拿大、②沙烏地阿拉伯、③阿聯、④墨西哥、⑤新加坡、⑥歐洲新站點：荷蘭、瑞典、波蘭、比利時、愛爾蘭。<br>
+                * 歐洲新站點（荷、瑞、波、比、愛），暫不適用廣告升級3福利
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        function openModal(country) {
+            document.getElementById(country + '-modal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(country) {
+            document.getElementById(country + '-modal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside of it
+        window.onclick = function(event) {
+            const modals = document.querySelectorAll('.modal');
+            modals.forEach(modal => {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        }
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                const modals = document.querySelectorAll('.modal');
+                modals.forEach(modal => {
+                    modal.style.display = 'none';
+                });
+                document.body.style.overflow = 'auto';
+            }
+        });
+    </script>
+</body>
+</html>
